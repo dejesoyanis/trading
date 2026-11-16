@@ -17,5 +17,11 @@ Thumbs.db
 # Rustfmt backups
 **/*.rs.bk
 
-# Local public-documentation archive. Provenance hashes are committed. Document bytes are not.
+# Local public-documentation archive and custody packages. Provenance hashes are committed. Document bytes are not.
 /research-archive/
+*.ibkr-custody-pack.zip
+*.ibkr-custody-pack.zip.sha256
+
+# Local bytecode from the research-only custody tool.
+__pycache__/
+*.pyc

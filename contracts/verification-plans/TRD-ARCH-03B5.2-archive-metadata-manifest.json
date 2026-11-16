@@ -1,0 +1,296 @@
+{
+  "absent_archive_status": "ARCHIVED_BYTES_NOT_AVAILABLE",
+  "added_to_canonical_registry": false,
+  "arch_dec_49_satisfied": false,
+  "arch_dec_63_assigned": false,
+  "broker_connection_authorized": false,
+  "broker_dispatch_approved": false,
+  "broker_raw_payloads_included": false,
+  "broker_testing_authorized": false,
+  "byte_integrity_pass_without_bodies": false,
+  "canonical_schemas_published": false,
+  "closes_xc_findings": false,
+  "completeness_proof_approved": false,
+  "custodian": "UNRECORDED",
+  "date": "2026-11-16",
+  "default_worktree_export_path": "research-archive/custody-exports/ibkr-public-docs-primary-v1.ibkr-custody-pack.zip",
+  "document_role": "NON_RUNTIME_NON_WIRE_ARCHIVE_METADATA_MANIFEST",
+  "economic_finality_predicate_approved": false,
+  "economic_posting_approved": false,
+  "encryption_applied": false,
+  "entries": [
+    {
+      "bytes": 148042,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-001",
+      "relative_path": "bodies/00-www_interactivebrokers_com-docs-root.html.bin",
+      "sha256": "1c8f4e050863048a6ce0aae382c5a6cdff21232f81a53eddb8fd691ce39084e6",
+      "source_id": "SRC-03B51-001"
+    },
+    {
+      "bytes": 13305,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-002",
+      "relative_path": "bodies/01-www.interactivebrokers.com_docs_llms.txt.bin",
+      "sha256": "a4522bef1b17c5fb482ab30928ff3a9bfcc406d0129cf203e6138e95a7923019",
+      "source_id": "SRC-03B51-002"
+    },
+    {
+      "bytes": 191597,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-003",
+      "relative_path": "bodies/03-www.interactivebrokers.com_docs_tws-api.bin",
+      "sha256": "b1f546a59fbf64d7f896d56163de866306ddba151fef62df890e0a414621dac8",
+      "source_id": "SRC-03B51-003"
+    },
+    {
+      "bytes": 168812,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-004",
+      "relative_path": "bodies/04-www.interactivebrokers.com_docs_web-api.bin",
+      "sha256": "2aa3477c00269ad6b7f2d47bebfba67e4af580099ab10052a0cbc786463a6d71",
+      "source_id": "SRC-03B51-004"
+    },
+    {
+      "bytes": 34261,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-005",
+      "relative_path": "bodies/11-www_interactivebrokers_com-_docs_tws-api_llms.txt.bin",
+      "sha256": "2feb83a90af74dda793c7967100feadb1d6dff25fce9fdfdf31c995634d3d461",
+      "source_id": "SRC-03B51-005"
+    },
+    {
+      "bytes": 69779,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-006",
+      "relative_path": "bodies/12-www_interactivebrokers_com-_docs_web-api_llms.txt.bin",
+      "sha256": "a7f73f2353acb14c45007ed5440842004e568e75e72cd7225bd7754481be29fe",
+      "source_id": "SRC-03B51-006"
+    },
+    {
+      "bytes": 2246,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-007",
+      "relative_path": "bodies/docs_tws-api_doc_introduction.md.bin",
+      "sha256": "ba8d33c74f4c1bddbaf5089b31ff44fd64702c8f7f7925c382d540deee140ee0",
+      "source_id": "SRC-03B51-007"
+    },
+    {
+      "bytes": 958,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-008",
+      "relative_path": "bodies/docs_tws-api_doc_quick-start_order-id.md.bin",
+      "sha256": "8e3e498387fe0e1ecf61e51f1ff8bebcb1240c35f415971556a71a3764317fdd",
+      "source_id": "SRC-03B51-008"
+    },
+    {
+      "bytes": 20122,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-009",
+      "relative_path": "bodies/docs_tws-api_ref_order.md.bin",
+      "sha256": "29fc66e506236c1604bfa374e142e1ecffb4355f012856b24f4c4f55705ebe64",
+      "source_id": "SRC-03B51-009"
+    },
+    {
+      "bytes": 2354,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-010",
+      "relative_path": "bodies/docs_tws-api_ref_execution.md.bin",
+      "sha256": "2a1f16ff96b63b9264f532b744934fd37399cc287b4b4c417704c4ec9188ec09",
+      "source_id": "SRC-03B51-010"
+    },
+    {
+      "bytes": 3387,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-011",
+      "relative_path": "bodies/docs_tws-api_ref_order-state.md.bin",
+      "sha256": "81f4bea31594772a8636973ac684fe1c7f45f303fcb9dc4e96a58ff6b1bbff04",
+      "source_id": "SRC-03B51-011"
+    },
+    {
+      "bytes": 8530,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-012",
+      "relative_path": "bodies/docs_tws-api_doc_order-management_execution-details.md.bin",
+      "sha256": "401b8de5e8bc0078283bbf374cb24251c9d4bdafc2d57f0871b230ac4e6d7c90",
+      "source_id": "SRC-03B51-012"
+    },
+    {
+      "bytes": 7069,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-013",
+      "relative_path": "bodies/docs_tws-api_doc_order-management_order-status.md.bin",
+      "sha256": "0c5f2e34a2bc0c338057a1eaa93a0076a9bc8c9fd5ef5f15f3134d14cfdd6c44",
+      "source_id": "SRC-03B51-013"
+    },
+    {
+      "bytes": 7273,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-014",
+      "relative_path": "bodies/docs_tws-api_doc_order-management_open-orders.md.bin",
+      "sha256": "454b7349159c4ed1db1eb36765d96f11d116654f12598570dcc8d5879adf2d49",
+      "source_id": "SRC-03B51-014"
+    },
+    {
+      "bytes": 1287,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-015",
+      "relative_path": "bodies/docs_tws-api_doc_order-management_master-client-id.md.bin",
+      "sha256": "81cffeb36f6bdaefc1a3135205f1bd4a21343023dbe91014b27796764f87753d",
+      "source_id": "SRC-03B51-015"
+    },
+    {
+      "bytes": 2713,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-016",
+      "relative_path": "bodies/docs_tws-api_doc_order-management_commission-and-fees-report.md.bin",
+      "sha256": "aedca7dbe428013516444a67e98e52e839283c5ec8332a8ea58c2c73020ab454",
+      "source_id": "SRC-03B51-016"
+    },
+    {
+      "bytes": 3618,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-017",
+      "relative_path": "bodies/docs_tws-api_doc_connectivity_establishing-an-api-connection.md.bin",
+      "sha256": "30a3c45004b07df77828eed83a245ef7f439361405ef21d813597dfe50a30c61",
+      "source_id": "SRC-03B51-017"
+    },
+    {
+      "bytes": 1620,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-018",
+      "relative_path": "bodies/docs_tws-api_doc_connectivity_broken-api-socket-connection.md.bin",
+      "sha256": "e38eaf3ed2a00f8154aad0ba1b69f50f4bba392d497ebdff17b4d6e93c13d2f0",
+      "source_id": "SRC-03B51-018"
+    },
+    {
+      "bytes": 3332,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-019",
+      "relative_path": "bodies/docs_tws-api_doc_download-tws.md.bin",
+      "sha256": "632528a68b572d6a974f6636c0e18c4e45216d081e6750379c1d83262a3834e7",
+      "source_id": "SRC-03B51-019"
+    },
+    {
+      "bytes": 3662,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-020",
+      "relative_path": "bodies/docs_tws-api_doc_notes-limitations_tws-api-limitations.md.bin",
+      "sha256": "490e942a42d796fb62407404d2bea6965de0a94a9a5cfcb25f1af272e61cf4d5",
+      "source_id": "SRC-03B51-020"
+    },
+    {
+      "bytes": 2189,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-021",
+      "relative_path": "bodies/docs_tws-api_doc_orders_cancel-order.md.bin",
+      "sha256": "6ce41f0022a2da83e9f025c75f248138d3ace01a99b83a6585f3601d0ebce22a",
+      "source_id": "SRC-03B51-021"
+    },
+    {
+      "bytes": 2217,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-022",
+      "relative_path": "bodies/docs_tws-api_doc_orders_modify-order.md.bin",
+      "sha256": "7e3e28f56c377867d851af658e16ee7e9fc2fc6006f21840003da3576bdb5269",
+      "source_id": "SRC-03B51-022"
+    },
+    {
+      "bytes": 2287,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-023",
+      "relative_path": "bodies/docs_web-api_introduction.md.bin",
+      "sha256": "99867dc036c0b033e9d121cc4af75cba07f63d068e7e58b1d36e80109a44423d",
+      "source_id": "SRC-03B51-023"
+    },
+    {
+      "bytes": 507,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-024",
+      "relative_path": "bodies/docs_web-api_trading_orders_introduction.md.bin",
+      "sha256": "767f08665f12cf44c234ebb43643b23d1ad0bfe762eed2954dfabf992abd6efb",
+      "source_id": "SRC-03B51-024"
+    },
+    {
+      "bytes": 5960,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-025",
+      "relative_path": "bodies/docs_web-api_v1_endpoints_order-monitoring_order-status.md.bin",
+      "sha256": "b4801d465fea8a841b7129cf3b7555a633e84afcb2048ea6865cfdca374e54af",
+      "source_id": "SRC-03B51-025"
+    },
+    {
+      "bytes": 5046,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-026",
+      "relative_path": "bodies/docs_web-api_v1_endpoints_order-monitoring_live-orders.md.bin",
+      "sha256": "49de91b1632fd4286213e4dfe08b367173726cfc78a8fd32dcddc34b5e135962",
+      "source_id": "SRC-03B51-026"
+    },
+    {
+      "bytes": 3396,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-027",
+      "relative_path": "bodies/docs_web-api_v1_endpoints_order-monitoring_trades.md.bin",
+      "sha256": "7beb16532c8c259836f6f68706c24c0720f601764e64d01a9241f67da23f2c63",
+      "source_id": "SRC-03B51-027"
+    },
+    {
+      "bytes": 807,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-028",
+      "relative_path": "bodies/docs_web-api_authentication_cpgw_limitations-of-the-client-portal-gateway.md.bin",
+      "sha256": "e6df81a98998f1ed47e2756eaf0ffa7ee1651713ce60df58324863e081823f4a",
+      "source_id": "SRC-03B51-028"
+    },
+    {
+      "bytes": 2376,
+      "provenance_register": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "provenance_source_id": "SRC-03B51-029",
+      "relative_path": "bodies/docs_web-api_v1_endpoints_introduction.md.bin",
+      "sha256": "896f20b0fe63575a9ef29eb119b3436690946cf36e6f0ac902d80d0734d0adfb",
+      "source_id": "SRC-03B51-029"
+    }
+  ],
+  "entry_count": 29,
+  "environment_selected": false,
+  "external_broker_requests_executed": false,
+  "external_broker_tests_executed": false,
+  "failed_retrieval_bodies_included": false,
+  "format": "ibkr-public-doc-custody-v1",
+  "format_version": 1,
+  "implementation_authorized": false,
+  "live_trading_authorized": false,
+  "local_package_bytes": 736238,
+  "local_package_is_gitignored": true,
+  "local_package_is_remote_backup": false,
+  "local_package_relative_path": "research-archive/custody-exports/ibkr-public-docs-primary-v1.ibkr-custody-pack.zip",
+  "local_package_sha256": "c3c4cd65452c2c8f9224191acc91dc71733d6995cc71d83e3443743dd5e1a05e",
+  "metadata_status_without_bodies": "MANIFEST_METADATA_VALIDATED",
+  "network_requests_this_task": 0,
+  "new_arch_dec_assigned": false,
+  "not_a_broker_raw_payload_store": true,
+  "not_a_schema": true,
+  "not_a_wire_schema": true,
+  "not_registry_json": true,
+  "oms_transitions_approved": false,
+  "operator_storage_path": "UNRECORDED",
+  "order_send_authorized": false,
+  "paper_trading_authorized": false,
+  "read_only_broker_access_authorized": false,
+  "reads_approved": "NO_READS_APPROVED",
+  "retention_duration": "UNRECORDED",
+  "risk_release_approved": false,
+  "same_url_repeat_included": false,
+  "stage_e0_general": "STOP",
+  "stage_e0_named_action": "GO_LIMITED_PUBLIC_DOCS_ONLY",
+  "stage_e0_scope": "TRD-ARCH-03B.5.2 corroboration and offline custody only",
+  "stage_e1": "STOP",
+  "stage_e2": "STOP",
+  "stage_e3": "STOP",
+  "stage_e4": "STOP",
+  "task": "TRD-ARCH-03B.5.2",
+  "tool": "tools/research/archive_custody.py",
+  "uniqueness_guaranteed": false,
+  "version_tuple": "UNRECORDED"
+}

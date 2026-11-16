@@ -1,0 +1,1243 @@
+{
+  "added_to_canonical_registry": false,
+  "arch_dec_49_satisfied": false,
+  "arch_dec_63_assigned": false,
+  "broker_connection_authorized": false,
+  "broker_dispatch_approved": false,
+  "broker_testing_authorized": false,
+  "canonical_schemas_published": false,
+  "claim_count": 27,
+  "claims": [
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-01",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-008",
+        "SRC-03B51-010",
+        "SRC-03B51-014"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-02",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014",
+        "SRC-03B51-015",
+        "SRC-03B51-022"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-03",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-017",
+        "SRC-03B51-018",
+        "SRC-03B51-019"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-04",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-010",
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-05",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-009",
+        "SRC-03B51-014"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-06",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-022",
+        "SRC-03B51-010"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-07",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-010",
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-08",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-09",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-10",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013",
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-11",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-014",
+        "SRC-03B51-026",
+        "SRC-03B51-027"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-12",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-014",
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-13",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-026",
+        "SRC-03B51-027"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-14",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-025",
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-15",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014",
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-16",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-017",
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-17",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-019",
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-18",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-19",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-20",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-21",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-22",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-23",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-24",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-015"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-25",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-CLM-26",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-019",
+        "SRC-03B51-020"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-CLM-27",
+      "kind": "claim",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014"
+      ]
+    }
+  ],
+  "closes_xc_findings": false,
+  "completeness_proof_approved": false,
+  "date": "2026-11-16",
+  "document_role": "NON_RUNTIME_NON_WIRE_CORROBORATION_REGISTER",
+  "documented_claim_count": 13,
+  "economic_finality_predicate_approved": false,
+  "economic_posting_approved": false,
+  "environment_selected": false,
+  "external_broker_requests_executed": false,
+  "external_broker_tests_executed": false,
+  "hypothesis_claim_count": 14,
+  "implementation_authorized": false,
+  "live_trading_authorized": false,
+  "network_requests_this_task": 0,
+  "new_arch_dec_assigned": false,
+  "not_a_broker_raw_payload_store": true,
+  "not_a_schema": true,
+  "not_a_wire_schema": true,
+  "not_registry_json": true,
+  "oms_transitions_approved": false,
+  "open_conflicts": [
+    "orderId is described as client-managed, possibly not unique to an account, the order unique id, and in one parameter description the order client id.",
+    "permId is described as identifying an order in an account and as 0 for trades originating outside IB. Absent and null permId stay undistinguished.",
+    "Execution time scope is written as since midnight, the last 24 hours, and a 7-day TWS setting.",
+    "The word bust does not appear in the retrieved pages. That silence is not a negative finding.",
+    "PendingSubmit is not DISPATCH_STARTED.",
+    "Reconnect and unknown-send stay unresolved. XC-04 operational remainder stays OPEN."
+  ],
+  "order_send_authorized": false,
+  "paper_trading_authorized": false,
+  "quotation_policy": "Documented-claim passages stay in the predecessor research register and in the first-copy archive. This file does not copy them and does not upgrade them.",
+  "read_only_broker_access_authorized": false,
+  "reads_approved": "NO_READS_APPROVED",
+  "risk_release_approved": false,
+  "scenario_count": 43,
+  "scenarios": [
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A01",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-022"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A02",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014",
+        "SRC-03B51-015"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-A03",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-010"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A04",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A05",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-A06",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-010"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A07",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A08",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A09",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-A10",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A11",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A12",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A13",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-A14",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B01",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-026",
+        "SRC-03B51-025"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B02",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-B03",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-014"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-B04",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-B05",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-B06",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-B07",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-015"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B08",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-025"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B09",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-025",
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B10",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "id": "IBKR-SCN-B11",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-019"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C01",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C02",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C03",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C04",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C05",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C06",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C07",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-019"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C08",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-018"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C09",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C10",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C11",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-C12",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D01",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-014"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D02",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D03",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-026"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D04",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-013"
+      ]
+    },
+    {
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "documentation_corroboration": "SINGLE_OFFICIAL_COPY_ONLY",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D05",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": [
+        "SRC-03B51-012"
+      ]
+    },
+    {
+      "documentation_class": "NOT_RETRIEVED",
+      "documentation_corroboration": "NOT_RETRIEVED",
+      "empirical_upgrade": false,
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "hypothesis_status": "HYPOTHESIS",
+      "id": "IBKR-SCN-D06",
+      "kind": "scenario",
+      "pair_result": "SECOND_COPY_PENDING",
+      "predecessor_register": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "quotation_copied": false,
+      "second_copy_corroborates_broker_behavior": false,
+      "source_ids": []
+    }
+  ],
+  "stage_e0_general": "STOP",
+  "stage_e0_named_action": "GO_LIMITED_PUBLIC_DOCS_ONLY",
+  "stage_e0_scope": "TRD-ARCH-03B.5.2 corroboration and offline custody only",
+  "stage_e1": "STOP",
+  "stage_e2": "STOP",
+  "stage_e3": "STOP",
+  "stage_e4": "STOP",
+  "task": "TRD-ARCH-03B.5.2",
+  "uniqueness_guaranteed": false,
+  "version_tuple": "UNRECORDED",
+  "xc_01": "OPEN",
+  "xc_02_pred": "OPEN",
+  "xc_03_matrix": "OPEN",
+  "xc_04_remainder": "OPEN",
+  "xc_08_ibkr": "OPEN"
+}
