@@ -1,0 +1,2307 @@
+{
+  "document_role": "NON_RUNTIME_NON_WIRE_DRAFT_TRACEABILITY",
+  "task": "TRD-ARCH-03B.6.1",
+  "date": "2026-11-27",
+  "evaluation_time_utc": "2026-11-27T13:55:27Z",
+  "policy_version": "DRAFT_TRD_ARCH_03B61_NOT_RATIFIED",
+  "status": "DRAFT_NOT_RATIFIED",
+  "not_a_schema": true,
+  "not_a_canonical_type": true,
+  "not_a_wire_schema": true,
+  "not_registry_json": true,
+  "baseline_commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+  "baseline_subject": "TRD-ARCH-03B.6: Design Evidence Assurance Model and Review Source Policy",
+  "policy_in_force": false,
+  "supersession_decided": false,
+  "supersession_scope": "draft for ARCH-DEC-49 only",
+  "arch_dec_49_remains_binding": true,
+  "arch_dec_49_satisfied": false,
+  "arch_dec_50_effective": true,
+  "arch_dec_59_effective": true,
+  "arch_dec_60_effective": true,
+  "arch_dec_60_superseded": false,
+  "arch_dec_61_effective": true,
+  "arch_dec_62_effective": true,
+  "arch_dec_63_assigned": false,
+  "proposed_ids_63_through_74_allocated": false,
+  "questions": [
+    {
+      "question": "EAMQ-01",
+      "proposed_id_prose_only": "63",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-01C \u2014 typed records",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "levels stay separate",
+      "tests": [
+        "A03B61-T16",
+        "A03B61-T21"
+      ]
+    },
+    {
+      "question": "EAMQ-02",
+      "proposed_id_prose_only": "64",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-02C \u2014 dimensional states",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "three-valued predicates, no score",
+      "tests": [
+        "A03B61-T08",
+        "A03B61-T10",
+        "A03B61-T11",
+        "A03B61-T12"
+      ]
+    },
+    {
+      "question": "EAMQ-03",
+      "proposed_id_prose_only": "65",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-03C \u2014 authenticity",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "TLS alone is not authorship",
+      "tests": [
+        "A03B61-T03",
+        "A03B61-T13"
+      ]
+    },
+    {
+      "question": "EAMQ-04",
+      "proposed_id_prose_only": "66",
+      "allocated": false,
+      "refinement": "EAM-REF-01",
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-04C and EAM-REF-01",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "ARCH-DEC-50 unchanged",
+      "tests": [
+        "A03B61-T04",
+        "A03B61-T14",
+        "A03B61-T15",
+        "A03B61-T23",
+        "A03B61-T25"
+      ]
+    },
+    {
+      "question": "EAMQ-05",
+      "proposed_id_prose_only": "67",
+      "allocated": false,
+      "refinement": "EAM-REF-02",
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-05C and EAM-REF-02",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "no current pair upgraded",
+      "tests": [
+        "A03B61-T05",
+        "A03B61-T06",
+        "A03B61-T07"
+      ]
+    },
+    {
+      "question": "EAMQ-06",
+      "proposed_id_prose_only": "68",
+      "allocated": false,
+      "refinement": "EAM-REF-03",
+      "predecessor_recommendation": "A",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-06C and EAM-REF-03",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": "contracts/verification-plans/TRD-ARCH-03B6.1-supersession-draft.md",
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "ARCH-DEC-49 remains binding",
+      "tests": [
+        "A03B61-T08",
+        "A03B61-T19",
+        "A03B61-T22"
+      ]
+    },
+    {
+      "question": "EAMQ-07",
+      "proposed_id_prose_only": "69",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-07C \u2014 conflicts",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "stop marker is not a role",
+      "tests": [
+        "A03B61-T11",
+        "A03B61-T12"
+      ]
+    },
+    {
+      "question": "EAMQ-08",
+      "proposed_id_prose_only": "70",
+      "allocated": false,
+      "refinement": "EAM-REF-04",
+      "predecessor_recommendation": "A",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-08C and EAM-REF-04",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "ARCH-DEC-60 not superseded",
+      "tests": [
+        "A03B61-T15",
+        "A03B61-T25"
+      ]
+    },
+    {
+      "question": "EAMQ-09",
+      "proposed_id_prose_only": "71",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-09C \u2014 custody",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "missing bytes fail closed",
+      "tests": [
+        "A03B61-T01",
+        "A03B61-T02"
+      ]
+    },
+    {
+      "question": "EAMQ-10",
+      "proposed_id_prose_only": "72",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-10C \u2014 empirical packages",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "no universal guarantee",
+      "tests": [
+        "A03B61-T16",
+        "A03B61-T17",
+        "A03B61-T18",
+        "A03B61-T24"
+      ]
+    },
+    {
+      "question": "EAMQ-11",
+      "proposed_id_prose_only": "73",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-11C \u2014 governance",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "no circular approval",
+      "tests": [
+        "A03B61-T13",
+        "A03B61-T19",
+        "A03B61-T20"
+      ]
+    },
+    {
+      "question": "EAMQ-12",
+      "proposed_id_prose_only": "74",
+      "allocated": false,
+      "refinement": null,
+      "predecessor_recommendation": "C",
+      "selected_for_contract_finalization_only": "C",
+      "selection_is_ratification": false,
+      "normative_section": "EAMQ-12C \u2014 projection",
+      "normative_file": "contracts/verification-plans/TRD-ARCH-03B6.1-decision-contracts.md",
+      "supersession_file": null,
+      "threshold_file": "contracts/verification-plans/TRD-ARCH-03B6.1-purpose-policy-matrix.md",
+      "invariant": "historical statuses unchanged",
+      "tests": [
+        "A03B61-T21",
+        "A03B61-T22"
+      ]
+    }
+  ],
+  "refinements": [
+    {
+      "id": "EAM-REF-01",
+      "with": "EAMQ-04",
+      "proposed_id_prose_only": "66",
+      "effect": "document identity, document version, publication version, and runtime tuple stay distinct; ARCH-DEC-50 unchanged"
+    },
+    {
+      "id": "EAM-REF-02",
+      "with": "EAMQ-05",
+      "proposed_id_prose_only": "67",
+      "effect": "named provenance edges; no current pair upgraded"
+    },
+    {
+      "id": "EAM-REF-03",
+      "with": "EAMQ-06",
+      "proposed_id_prose_only": "68",
+      "effect": "purpose-specific second-copy draft; not effective"
+    },
+    {
+      "id": "EAM-REF-04",
+      "with": "EAMQ-08",
+      "proposed_id_prose_only": "70",
+      "effect": "additive events; tuple change still requires a new package; ARCH-DEC-60 not superseded"
+    }
+  ],
+  "primary_count": 29,
+  "pair_count": 29,
+  "claim_count": 27,
+  "scenario_count": 43,
+  "adfr_count": 78,
+  "manifest_source_count": 12,
+  "verified_pair_count": 0,
+  "second_copy_pending_count": 29,
+  "external_evidence": "EXTERNAL_EVIDENCE_PENDING",
+  "execution": "NOT_EXECUTED",
+  "reads_approved": "NO_READS_APPROVED",
+  "registry_status": "SKELETON_NOT_CANONICAL",
+  "part_b": "NO-GO",
+  "live_trading_authorized": false,
+  "broker_uniqueness_evidence": "EVIDENCE_PENDING",
+  "stage_e0_protocol": "STOP",
+  "stage_e1": "STOP",
+  "stage_e2": "STOP",
+  "stage_e3": "STOP",
+  "stage_e4": "STOP",
+  "primaries": [
+    {
+      "primary_source_id": "SRC-03B51-001",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-002",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-003",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-004",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-005",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-006",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-007",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-008",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-009",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-010",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-011",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-012",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-013",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-014",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-015",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-016",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-017",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-018",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-019",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-020",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-021",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-022",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-023",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-024",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-025",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-026",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-027",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-028",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-029",
+      "pair_status": "SECOND_COPY_PENDING",
+      "primary_version": "UNRECORDED",
+      "candidate_sha256": null,
+      "status_upgraded": false
+    }
+  ],
+  "pairs": [
+    {
+      "primary_source_id": "SRC-03B51-001",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-002",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-003",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-004",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-005",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-006",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-007",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-008",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-009",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-010",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-011",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-012",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-013",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-014",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-015",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-016",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-017",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-018",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-019",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-020",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-021",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-022",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-023",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-024",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-025",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-026",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-027",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-028",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    },
+    {
+      "primary_source_id": "SRC-03B51-029",
+      "pair_status": "SECOND_COPY_PENDING",
+      "independence_assessment": "NOT_ASSESSED_NO_SECOND_BODY",
+      "version_equivalence": "UNKNOWN",
+      "candidate_documentation_bytes_retrieved": false,
+      "status_upgraded": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "IBKR-CLM-01",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-008",
+        "SRC-03B51-010",
+        "SRC-03B51-014"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-02",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-014",
+        "SRC-03B51-015",
+        "SRC-03B51-022"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-03",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-017",
+        "SRC-03B51-018",
+        "SRC-03B51-019"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-04",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-010",
+        "SRC-03B51-012"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-05",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-009",
+        "SRC-03B51-014"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-06",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-022",
+        "SRC-03B51-010"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-07",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-010",
+        "SRC-03B51-012"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-08",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-012"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-09",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "NOT_RETRIEVED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-10",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-013",
+        "SRC-03B51-012"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-11",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-014",
+        "SRC-03B51-026",
+        "SRC-03B51-027"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-12",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-014",
+        "SRC-03B51-026"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-13",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-026",
+        "SRC-03B51-027"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-14",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-025",
+        "SRC-03B51-026"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-15",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-014",
+        "SRC-03B51-026"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-16",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-017",
+        "SRC-03B51-018"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-17",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-019",
+        "SRC-03B51-012"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-18",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-012",
+        "SRC-03B51-018"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-19",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-013"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-20",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-013"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-21",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "NOT_RETRIEVED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-22",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "NOT_RETRIEVED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-23",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-018"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-24",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-015"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-25",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "NOT_RETRIEVED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-26",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-019",
+        "SRC-03B51-020"
+      ],
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-CLM-27",
+      "hypothesis_status": "HYPOTHESIS",
+      "documentation_class": "OFFICIAL_DOCUMENTATION_OBTAINED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "source_ids": [
+        "SRC-03B51-014"
+      ],
+      "status_upgraded": false
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "IBKR-SCN-A01",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A02",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A03",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A04",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A05",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A06",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A07",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A08",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A09",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A10",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A11",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A12",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A13",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-A14",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B01",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B02",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B03",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B04",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B05",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B06",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B07",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B08",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B09",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B10",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-B11",
+      "hypothesis_status": "DOCUMENTED_CLAIM_NOT_EMPIRICALLY_VERIFIED",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C01",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C02",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C03",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C04",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C05",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C06",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C07",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C08",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C09",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C10",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C11",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-C12",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D01",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D02",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D03",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D04",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D05",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    },
+    {
+      "id": "IBKR-SCN-D06",
+      "hypothesis_status": "HYPOTHESIS",
+      "evidence": "EXTERNAL_EVIDENCE_PENDING",
+      "execution": "NOT_EXECUTED",
+      "status_upgraded": false
+    }
+  ],
+  "adfr": {
+    "entry_count": 78,
+    "verification_values": [
+      "NOT_VERIFIED"
+    ],
+    "superseded": "ADFR-CROSS-005",
+    "successor": "ADFR-CR-B10-001",
+    "changed": false,
+    "entries": [
+      {
+        "id": "ADFR-CR-B10-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "DESIGN_RESOLVED",
+        "supersedes": "ADFR-CROSS-005",
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": "ADFR-CR-B10-001",
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-CROSS-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-007",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-008",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-009",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET01-010",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-007",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-008",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-009",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET02-010",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "CONFIRMED_DECISION",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET03-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET03-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET03-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET03-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET04-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET04-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET04-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET04-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET05-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET05-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET05-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET06-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET06-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET06-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET07-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET07-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET07-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET07-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET08-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET08-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET08-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET08-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET09-007",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-007",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-008",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-DET10-009",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-006",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-007",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P0-008",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P1-001",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P1-002",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P1-003",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P1-004",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      },
+      {
+        "id": "ADFR-P1-005",
+        "verification": "NOT_VERIFIED",
+        "lifecycle": "NOT_SUPERSEDED",
+        "status": "PROPOSED_FOR_ACCEPTANCE",
+        "supersedes": null,
+        "superseded_by": null,
+        "status_upgraded": false
+      }
+    ]
+  },
+  "manifest_sources": [
+    {
+      "repository_path": "contracts/sources/DET-01-Order-Workflow-and-Finality-Contract-v1.0.md",
+      "sha256": "a79bec0d8084594a0f21399c453ab82e2499e237f9deabc2222ae8e28afbadad",
+      "bytes": 10277,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/DET-02-Risk-Contract-v1.0.md",
+      "sha256": "edbdbc13ac25d9f4a0daa7624d1506353ad4f183aa6a02febec69500582e1646",
+      "bytes": 10594,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/DET-03-bis-DET-08-Architecture-Contracts-v1.0.md",
+      "sha256": "330e8d6d20768d722a8b03dd0fb57fc549f8bdcbde39d55a5c95a968aebcb6c3",
+      "bytes": 25363,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/DET-09-bis-DET-10-und-Cross-Contract-Review-v1.0.md",
+      "sha256": "bfe68c71440be3324e97a41fd4ef885783f252e17b3135937239516ed3537895",
+      "bytes": 24778,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/P0-Resolution-Contracts-CR-B01-bis-CR-B04-v1.0.md",
+      "sha256": "5e55ea07ada2df9ff31a132e9cb42d769488bdb4c4cc7c22c143fe7bbea9a2bc",
+      "bytes": 25957,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/P1-Resolution-Contracts-CR-B05-bis-CR-B09-v1.0.md",
+      "sha256": "9333b13bb6940effee045fddca326a20b54fc72aa3f7f3325fa924ad0b973ce8",
+      "bytes": 9562,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/ADFR-Consolidated-v1.0.json",
+      "sha256": "272a6dabdb411701a25dd708577dbb498c7a7cd2754d83c612e85454a178a1d5",
+      "bytes": 29880,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/ADFR-Consolidated-v1.0.csv",
+      "sha256": "b5577302650e3d497465b93063d149313ec1197a38ddad3a9e7a6f223757ec32",
+      "bytes": 13138,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/Architecture-Consolidation-and-Acceptance-v1.0.md",
+      "sha256": "9f1fdd36e0a45343762a2d608b7b71dccaa45f82e41f7adbddbf1560e18bd9a1",
+      "bytes": 5770,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/Implementation-Roadmap-and-Cursor-Prompt-Plan-v1.0.md",
+      "sha256": "37658b435462b368628fe2ba9c83520ca2f82db3703397fee66fab36aa3c8cb6",
+      "bytes": 5213,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/CR-B10-Domain-Glossary-and-Schema-Registry-v1.0.md",
+      "sha256": "3dfe82fc187fd8cd2703f1113ffd4e1c03d18849ec5c010ed3026740144e87b9",
+      "bytes": 13166,
+      "status_upgraded": false
+    },
+    {
+      "repository_path": "contracts/sources/M0-02A-UD-01-bis-UD-09-Architecture-Resolution-v1.0.md",
+      "sha256": "b9bbb7c28634bbf906a2c5fb6dac685a4a4f5bccacfe37a4f543a3feb308ae17",
+      "bytes": 10850,
+      "status_upgraded": false
+    }
+  ],
+  "open_findings_preserved": {
+    "XC-01": "OPEN",
+    "XC-08-IBKR": "OPEN",
+    "XC-02-PRED": "OPEN",
+    "XC-03-MATRIX": "OPEN",
+    "XC-04-operational-remainder": "OPEN",
+    "XC-05-LOCK": "OPEN",
+    "XC-06": "OPEN",
+    "XC-09-RESET": "OPEN",
+    "XC-10-ACTION": "OPEN"
+  },
+  "consulted_sources": [
+    {
+      "path": "docs/architecture/TRD-ARCH-03B.6-report.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "full report",
+      "sha256": "3925ea3a8c823dc1380d1a84ce7e37a03164b518512b0e1e18314e77a065f3f7",
+      "bytes": 14959
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B6-evidence-assurance-model.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "Levels through Three-valued predicates",
+      "sha256": "6dffd188de162cb39a5ece021755c70c1403a00ca64428848dd0361934077ed9",
+      "bytes": 13125
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B6-policy-matrix.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "Purpose matrix",
+      "sha256": "bae70cca7342360c568064cf411c5c934283bb9a552b668a15c5e02fb2e9372e",
+      "bytes": 10091
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B6-approval-requests.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "EAMQ-01 through EAMQ-12",
+      "sha256": "84f8c6be5b6065ec58104cc2ec09c51a00c1d99a0efbf7b4b2f724bc487f1697",
+      "bytes": 31332
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B6-source-policy-conflict-review.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "Binding gate",
+      "sha256": "7f28c3d8a1e01476142f763f5ef56a2a0d5889b34e7794fef9d85e4fbf93f1b2",
+      "bytes": 11886
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B6-draft-traceability.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "projection counts",
+      "sha256": "d7d1e4a1437fe7f3011498a055e16a28272c87ac9ae2c48d508bd010d8a94c8f",
+      "bytes": 163101
+    },
+    {
+      "path": "docs/architecture/TRD-ARCH-03B.5.3-report.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "full report",
+      "sha256": "9f9919c9b7188e5a44bb4c99b3c47509722ee31d25b56a461f1d60e3f80b6c57",
+      "bytes": 15921
+    },
+    {
+      "path": "contracts/decisions/ARCH-DEC-49-bis-62-2026-11-15.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "ARCH-DEC-49 through ARCH-DEC-62",
+      "sha256": "5400a7d65d30a144f5369e8683533087aa63d3d06775f0b566f0cb3f61904648",
+      "bytes": 51486
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B4-ibkr-verification-protocol.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "Stages E0 through E4",
+      "sha256": "70eea6d1ab6047c56baed77f5ee42631c7ed4da348a2c4387796334a1335530c",
+      "bytes": 8773
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B4-ibkr-evidence-inventory.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "IBKR-CLM-01 through IBKR-CLM-27",
+      "sha256": "3d25e0e52282a6a35649431ad315ec672bb1f7c8580e70b47378557795f89fc9",
+      "bytes": 52371
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5-source-index.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "research_topics T-01 through T-14",
+      "sha256": "d1b19025a9ff9b12554864a850a662ab27b6e930484e88a21d6db8f9bc9f0f5a",
+      "bytes": 43503
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5.1-acquisition-register.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "sources",
+      "sha256": "93453bb5db9b7436b2acb4b8786d81e3c56b5ab534cbe891d69a0185e03f1cce",
+      "bytes": 56071
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5.1-research-register.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "claims limitations",
+      "sha256": "593edb3b91b906c57e07f25f3ec4e8e6d85abb2dde36ee159c3946563aaab391",
+      "bytes": 73636
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5.2-claim-scenario-corroboration.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "claims and scenarios",
+      "sha256": "77e895cf01d958eb62b5490a6ce95513622be84fa01e4a7ef09a71587a7ef765",
+      "bytes": 47701
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5.3-pair-evaluation.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "pairs",
+      "sha256": "187ca4b2efd9adbe79d72006f746f54a464c4a3d37fb64933c0279ff640d7c75",
+      "bytes": 40367
+    },
+    {
+      "path": "contracts/verification-plans/TRD-ARCH-03B5.3-independence-adjudication.md",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "full adjudication",
+      "sha256": "802d5a38b7ab3d1689d006014221bd0f260550e5e91df8313b43b16a9f210fe7",
+      "bytes": 13581
+    },
+    {
+      "path": "contracts/registry/registry.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "registry_status",
+      "sha256": "7abed2af5363726403175c6524bd7a4d05d36b8735ad48442fc26941f8d98197",
+      "bytes": 44332
+    },
+    {
+      "path": "contracts/source-manifest.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "files",
+      "sha256": "82b205d27172ad234d46cfa2a59f0f4785128dd7a6282dea1aab32b412fc2808",
+      "bytes": 17945
+    },
+    {
+      "path": "contracts/sources/ADFR-Consolidated-v1.0.json",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "entries",
+      "sha256": "272a6dabdb411701a25dd708577dbb498c7a7cd2754d83c612e85454a178a1d5",
+      "bytes": 29880
+    },
+    {
+      "path": "contracts/sources/ADFR-Consolidated-v1.0.csv",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "full file",
+      "sha256": "b5577302650e3d497465b93063d149313ec1197a38ddad3a9e7a6f223757ec32",
+      "bytes": 13138
+    },
+    {
+      "path": "research-archive/custody-exports/ibkr-public-docs-primary-v1.ibkr-custody-pack.zip",
+      "commit": "5dee00d21717fe7e6d1269d8f370c50b3b95c0a4",
+      "section": "custody zip bytes",
+      "sha256": "c3c4cd65452c2c8f9224191acc91dc71733d6995cc71d83e3443743dd5e1a05e",
+      "bytes": 736238
+    }
+  ],
+  "predecessor_projection": "contracts/verification-plans/TRD-ARCH-03B6-draft-traceability.json",
+  "network_requests_this_task": 0
+}

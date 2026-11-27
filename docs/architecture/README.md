@@ -152,6 +152,8 @@ TRD-ARCH-03B.5.3 writes a provisional reading of ARCH-DEC-49 and requests three 
 
 TRD-ARCH-03B.6 drafts an evidence-assurance model and reviews the source-policy conflict with ARCH-DEC-49. IBKRSRCQ-01 variant C is an elaboration direction only. EAMQ-01 through EAMQ-12 stay pending. No decision is superseded. The record is [TRD-ARCH-03B.6-report.md](TRD-ARCH-03B.6-report.md). A draft label is not a broker test and not live-trading authorization.
 
+TRD-ARCH-03B.6.1 drafts decision contracts for those questions. Variant C and the four refinements are a contract-finalization selection, not a ratification. ARCH-DEC-49 stays binding. The record is [TRD-ARCH-03B.6.1-report.md](TRD-ARCH-03B.6.1-report.md). A draft threshold is not a broker test and not live-trading authorization.
+
 CR-B10 v1.0-draft is copied at `contracts/sources/CR-B10-Domain-Glossary-and-Schema-Registry-v1.0.md`. Its enum names stay draft. The architecture resolution for UD-01 through UD-09 is copied beside it. That resolution is DESIGN_RESOLVED / IMPLEMENTATION_PENDING. It refines provisional CR-B10 details and does not replace a DET invariant. Broker uniqueness stays EVIDENCE_PENDING.
 
 M0-02A adds the draft vocabulary in `trading-domain` and `contracts/domain/glossary.md`. It does not invent transition tables, and it does not implement order, risk, execution, or broker behavior. M0-02B-a adds a registry skeleton that cannot publish canonical schemas. M0-02A.2 locally tested a subset of the resolution's type adjustments. M0-02B-b, the canonical schemas and fixtures, stays NO-GO. The DET and CR bodies are now present and not reviewed. Canonical wire gates are not implemented. Safety-critical trading behavior stays absent. Live trading is not authorized.
