@@ -6,14 +6,16 @@ The decision records named below were binding inputs. Their full text is not in 
 
 ## Overview
 
-One Cargo workspace builds a modular Rust monolith. `trading-api` is the composition root and the only executable. It reads configuration, starts structured logging, and serves two HTTP routes:
+One Cargo workspace builds a modular Rust monolith. `trading-api` is the composition root and the only Cargo executable. It reads configuration, starts structured logging, and serves these health routes:
 
 - `GET /health/live` — the process is running. This check does not touch PostgreSQL.
 - `GET /health/ready` — PostgreSQL accepted a connection and the embedded infrastructure schema is present and compatible.
 
-**HTTP readiness is not Trading Readiness and grants no submission authority.** Neither route authorizes an order. A future trading halt is a domain decision. It is not implemented by shutting down this process.
+TRD-DEV-01 adds two read-only synthetic fixture routes. The health routes above are unchanged. The note at the end of this file records that addition.
 
-NATS JetStream, the Next.js frontend, and the Python research environment are outside this milestone.
+**HTTP readiness is not Trading Readiness and grants no submission authority.** Neither health route authorizes an order. A future trading halt is a domain decision. It is not implemented by shutting down this process.
+
+NATS JetStream and the Python research environment are outside the implemented product slice. The local Next.js workspace is the TRD-DEV-01 fixture UI described at the end of this file.
 
 ## Migration and readiness
 
@@ -60,7 +62,7 @@ There is no orchestration framework and no trading-readiness state machine. M0-0
 | `trading-broker` | Reserved package | Broker-neutral submission interface |
 | `trading-ibkr` | Reserved package | Interactive Brokers connection and credentials |
 | `trading-persistence` | Lazy pool, explicit infrastructure migration, read-only schema check | OMS, risk, execution, and broker-identity tables |
-| `trading-api` | Process, configuration, logging, health routes, migration command | Trading commands |
+| `trading-api` | Process, configuration, logging, health routes, read-only synthetic fixture routes, migration command | Trading commands |
 
 `trading-readiness`, `trading-execution`, `trading-identity`, and `trading-audit` are later candidates. They are not crates yet.
 
@@ -159,3 +161,9 @@ TRD-ARCH-03B.6.1.1 reviews those drafts for independence, scope, empirical suppo
 CR-B10 v1.0-draft is copied at `contracts/sources/CR-B10-Domain-Glossary-and-Schema-Registry-v1.0.md`. Its enum names stay draft. The architecture resolution for UD-01 through UD-09 is copied beside it. That resolution is DESIGN_RESOLVED / IMPLEMENTATION_PENDING. It refines provisional CR-B10 details and does not replace a DET invariant. Broker uniqueness stays EVIDENCE_PENDING.
 
 M0-02A adds the draft vocabulary in `trading-domain` and `contracts/domain/glossary.md`. It does not invent transition tables, and it does not implement order, risk, execution, or broker behavior. M0-02B-a adds a registry skeleton that cannot publish canonical schemas. M0-02A.2 locally tested a subset of the resolution's type adjustments. M0-02B-b, the canonical schemas and fixtures, stays NO-GO. The DET and CR bodies are now present and not reviewed. Canonical wire gates are not implemented. Safety-critical trading behavior stays absent. Live trading is not authorized.
+
+## TRD-DEV-01 route note
+
+TRD-DEV-01 adds a local, read-only synthetic fixture surface. It does not change ARCH-DEC-49, which stays binding and unsatisfied. Stages E0 through E4 stay STOP. Decisions 63 through 74 stay unallocated. The schema registry stays `SKELETON_NOT_CANONICAL` and part B stays NO-GO.
+
+`trading-api` also serves `GET /api/v1/fixtures/instruments` and `GET /api/v1/fixtures/instruments/{id}/candles`. Those routes read an in-process synthetic catalog. They do not read PostgreSQL, a broker, or an external market-data service. `apps/trading-web` is a loopback Next.js workspace for that catalog. It is not trading readiness, not paper trading, and not live trading. Health routes are unchanged: liveness does not touch PostgreSQL, and readiness is still only the read-only database check.

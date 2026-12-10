@@ -121,3 +121,120 @@ Logs may include the database user, host, port, and database name. They must not
 Ctrl-C requests graceful shutdown on every supported platform. Unix builds also treat SIGTERM as the same request. Windows builds do not install a SIGTERM handler. The server task is given 10 seconds to finish. If it does not, the task is aborted and the process exits nonzero. `Drop` for the server handle signals and aborts without waiting. It is not a graceful shutdown.
 
 If the HTTP task stops before a shutdown signal, the process exits nonzero. That failure is process lifecycle. It is not a trading halt, and a future trading halt must not be implemented by stopping this process.
+
+## Synthetic market workspace
+
+This is a local read-only slice. It does not connect to a broker, submit orders, or read an external market-data service. Fixture prices are synthetic. HTTP readiness is not trading readiness.
+
+Prerequisites in addition to the Rust toolchain: Node.js and npm. This repository was developed with Node.js 24.21.0 and npm 11.19.0. PostgreSQL is optional. The fixture routes respond when the database is down, and `GET /health/ready` then stays HTTP 503.
+
+The web dependencies are pinned in `apps/trading-web/package.json` and `apps/trading-web/package-lock.json`. Install them from the official npm registry with lifecycle scripts disabled. The published packages do not need those scripts to run, and the Playwright browser download is a separate command:
+
+```powershell
+npm --prefix apps/trading-web ci --ignore-scripts --registry https://registry.npmjs.org
+```
+
+```sh
+npm --prefix apps/trading-web ci --ignore-scripts --registry https://registry.npmjs.org
+```
+
+When the lockfile and the local npm cache already contain those packages:
+
+```powershell
+npm --prefix apps/trading-web ci --ignore-scripts --offline
+```
+
+```sh
+npm --prefix apps/trading-web ci --ignore-scripts --offline
+```
+
+The browser test needs the Playwright Chromium binary that matches the pinned Playwright package. This is a separate download from the official Playwright distribution:
+
+```powershell
+npx --prefix apps/trading-web --no-install playwright install chromium
+```
+
+```sh
+npx --prefix apps/trading-web --no-install playwright install chromium
+```
+
+`apps/trading-web/.env.example` sets `TRADING_API_ORIGIN` for a non-default loopback API address. The default is `http://127.0.0.1:8080`. Copy it to `apps/trading-web/.env` only when the API port is not 8080. The value must be `http://127.0.0.1` or `http://[::1]` with an explicit port and no credentials, path, query, or fragment. `localhost` is rejected.
+
+Start the API and the workspace in two terminals from the repository root. The API still requires `DATABASE_URL` even though the fixture routes do not query PostgreSQL. Copy `.env.example` to `.env` first, or export the variables yourself. `paper` and `live` are still rejected.
+
+```powershell
+cargo run -p trading-api --locked --offline
+```
+
+```powershell
+npm --prefix apps/trading-web run dev
+```
+
+```sh
+cargo run -p trading-api --locked --offline
+```
+
+```sh
+npm --prefix apps/trading-web run dev
+```
+
+Open `http://127.0.0.1:3000`. The API listens on `http://127.0.0.1:8080`. Examples:
+
+```text
+GET http://127.0.0.1:8080/health/live
+GET http://127.0.0.1:8080/health/ready
+GET http://127.0.0.1:8080/api/v1/fixtures/instruments?q=aapl&limit=5
+GET http://127.0.0.1:8080/api/v1/fixtures/instruments/fixture-aapl/candles?range=1M
+```
+
+`range` is `1D`, `1W`, `1M`, `3M`, or `1Y`. Stop each process with Ctrl+C in its terminal.
+
+`npm run dev` and `npm run build` set `NEXT_TELEMETRY_DISABLED=1`. The production UI, after `npm --prefix apps/trading-web run build`, is:
+
+```powershell
+npm --prefix apps/trading-web run start
+```
+
+```sh
+npm --prefix apps/trading-web run start
+```
+
+Checks from `apps/trading-web`, as separate commands:
+
+```text
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npm run test:e2e
+```
+
+`npm run test:e2e` expects the production build and free loopback ports 3000 and 8080. It starts its own API and Next.js processes and stops those processes when it finishes.
+
+Research checks from the repository root:
+
+```powershell
+python -m unittest discover -s tools/research -p "test_*.py"
+```
+
+```sh
+python -m unittest discover -s tools/research -p "test_*.py"
+```
+
+If that command fails with `ImportError: Start directory is not importable: 'tools/research'`, run the same discovery from `tools/research` instead. Do not edit the historical test files:
+
+```powershell
+python -m unittest discover -p "test_*.py"
+```
+
+```sh
+python -m unittest discover -p "test_*.py"
+```
+
+Troubleshooting:
+
+- Node or npm is missing: install Node.js, then run the registry install above. A missing cache is not an offline install.
+- `npm ci --offline` fails: the lockfile or the local npm cache does not contain the packages. Use the registry install. Do not treat that as a successful offline setup.
+- Port 8080 or 3000 is in use: stop the other process. The API bind address is `HTTP_BIND_ADDRESS`. If you move the API, set `TRADING_API_ORIGIN` to that same loopback origin and restart the workspace.
+- PostgreSQL is not running: leave it stopped. Liveness stays available, readiness stays HTTP 503, and the fixture workspace still loads. Do not read a 503 as trading readiness.
+- The chart is empty and the page names an offline fixture service: the API process is not running, or `TRADING_API_ORIGIN` does not match it. No substitute prices are shown.

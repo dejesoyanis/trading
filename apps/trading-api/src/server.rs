@@ -488,4 +488,147 @@ mod tests {
             .expect("drop should abort the server task")
             .expect("abort notification");
     }
+
+    #[tokio::test]
+    async fn fixture_routes_work_when_postgres_is_unavailable() {
+        port_one_is_closed().await;
+        let server = start(test_config()).await.expect("server should start");
+        let address = server.local_addr();
+
+        let live = http_request(address, "GET", "/health/live").await;
+        assert_eq!(status_code(&live), 200, "{live}");
+        assert!(live.contains("\"status\":\"ok\""));
+        let ready = http_request(address, "GET", "/health/ready").await;
+        assert_eq!(status_code(&ready), 503, "{ready}");
+        assert!(ready.contains("\"status\":\"not_ready\""));
+        assert!(ready.contains("\"postgres\":\"unavailable\""));
+        let orders = http_request(address, "GET", "/orders").await;
+        assert_eq!(status_code(&orders), 404, "{orders}");
+
+        let catalog = http_request(address, "GET", "/api/v1/fixtures/instruments").await;
+        assert_eq!(status_code(&catalog), 200, "{catalog}");
+        assert!(
+            header_value(&catalog, "content-type").starts_with("application/json"),
+            "{catalog}"
+        );
+        assert_eq!(header_value(&catalog, "cache-control"), "no-store");
+        assert_eq!(header_value(&catalog, "x-correlation-id").len(), 36);
+        let catalog_body = catalog.split("\r\n\r\n").nth(1).unwrap_or("");
+        assert!(catalog_body.contains("\"source\":\"SYNTHETIC_FIXTURE\""));
+        assert!(catalog_body.contains("\"synthetic\":true"));
+        assert!(catalog_body.contains("\"data_version\":\"fixture-v1\""));
+        assert!(catalog_body.contains("\"symbol\":\"AAPL\""));
+        assert!(catalog_body.contains("\"id\":\"fixture-qqq\""));
+        assert!(!catalog_body.contains("super-secret-password"));
+        assert!(!catalog_body.contains(SECRET_URL));
+
+        let search = http_request(
+            address,
+            "GET",
+            "/api/v1/fixtures/instruments?q=%20NvDa%20&limit=5",
+        )
+        .await;
+        assert_eq!(status_code(&search), 200, "{search}");
+        assert!(search.contains("\"symbol\":\"NVDA\""));
+        assert!(!search.contains("\"symbol\":\"AAPL\""));
+
+        let again = http_request(
+            address,
+            "GET",
+            "/api/v1/fixtures/instruments?q=nvda&limit=5",
+        )
+        .await;
+        assert_eq!(
+            search.split("\r\n\r\n").nth(1),
+            again.split("\r\n\r\n").nth(1)
+        );
+
+        for (range, interval) in [
+            ("1D", "1h"),
+            ("1W", "1d"),
+            ("1M", "1d"),
+            ("3M", "1d"),
+            ("1Y", "1d"),
+        ] {
+            let path = format!("/api/v1/fixtures/instruments/fixture-aapl/candles?range={range}");
+            let response = http_request(address, "GET", &path).await;
+            assert_eq!(status_code(&response), 200, "{response}");
+            assert!(
+                header_value(&response, "content-type").starts_with("application/json"),
+                "{response}"
+            );
+            assert_eq!(header_value(&response, "cache-control"), "no-store");
+            assert_eq!(header_value(&response, "x-correlation-id").len(), 36);
+            assert!(
+                response.contains(&format!("\"range\":\"{range}\"")),
+                "{response}"
+            );
+            assert!(
+                response.contains(&format!("\"interval\":\"{interval}\"")),
+                "{response}"
+            );
+            assert!(response.contains("\"source\":\"SYNTHETIC_FIXTURE\""));
+            assert!(response.contains("\"synthetic\":true"));
+            assert!(response.contains("\"open\":\""));
+            assert!(!response.contains("\"volume\":\""));
+            assert!(!response.contains("super-secret-password"));
+        }
+
+        let month = http_request(
+            address,
+            "GET",
+            "/api/v1/fixtures/instruments/fixture-aapl/candles?range=1M",
+        )
+        .await;
+        let month_again = http_request(
+            address,
+            "GET",
+            "/api/v1/fixtures/instruments/fixture-aapl/candles?range=1M",
+        )
+        .await;
+        assert_eq!(
+            month.split("\r\n\r\n").nth(1),
+            month_again.split("\r\n\r\n").nth(1)
+        );
+
+        let long_query = format!("/api/v1/fixtures/instruments?q={}", "a".repeat(101));
+        for path in [
+            "/api/v1/fixtures/instruments?limit=0",
+            "/api/v1/fixtures/instruments?limit=51",
+            "/api/v1/fixtures/instruments?limit=abc",
+            long_query.as_str(),
+            "/api/v1/fixtures/instruments/fixture-aapl/candles?range=2Y",
+            "/api/v1/fixtures/instruments/fixture-aapl/candles",
+        ] {
+            let response = http_request(address, "GET", path).await;
+            assert_eq!(status_code(&response), 400, "{path} {response}");
+            assert!(response.contains("\"error\":\"invalid_parameter\""));
+            assert_eq!(header_value(&response, "cache-control"), "no-store");
+            assert_eq!(header_value(&response, "x-correlation-id").len(), 36);
+        }
+
+        let missing = http_request(
+            address,
+            "GET",
+            "/api/v1/fixtures/instruments/fixture-nope/candles?range=1M",
+        )
+        .await;
+        assert_eq!(status_code(&missing), 404, "{missing}");
+        assert!(missing.contains("\"error\":\"unknown_instrument\""));
+        assert!(!missing.contains("fixture-nope"));
+
+        for path in [
+            "/api/v1/fixtures/instruments",
+            "/api/v1/fixtures/instruments/fixture-aapl/candles",
+        ] {
+            let response = http_request(address, "POST", path).await;
+            assert_eq!(status_code(&response), 405, "{path} {response}");
+            assert_eq!(header_value(&response, "x-correlation-id").len(), 36);
+        }
+
+        server
+            .shutdown(Duration::from_secs(2))
+            .await
+            .expect("server should shut down");
+    }
 }

@@ -25,3 +25,11 @@ Thumbs.db
 # Local bytecode from the research-only custody tool.
 __pycache__/
 *.pyc
+
+# Local Next.js workspace. Source and the npm lockfile stay tracked.
+node_modules/
+.next/
+apps/trading-web/test-results/
+apps/trading-web/playwright-report/
+apps/trading-web/blob-report/
+*.tsbuildinfo

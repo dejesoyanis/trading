@@ -16,6 +16,7 @@ The Cargo workspace is the git repository root. `trading-api` is the only proces
 
 ```text
 apps/trading-api            HTTP process, migration command, and composition root
+apps/trading-web            loopback Next.js workspace for synthetic fixtures
 crates/trading-common       redacted secrets, correlation ids, error chains
 crates/trading-domain       draft domain vocabulary; no order state machine
 crates/trading-application  deployment-environment context; no order workflows
@@ -66,6 +67,8 @@ cargo run -p trading-api
 4. `GET /health/ready` returns HTTP 200 only after step 2 has succeeded against that database.
 
 The process listens on `127.0.0.1:8080` by default. `GET /health/live` reports that the process is running and does not touch PostgreSQL. `GET /health/ready` is a read-only connectivity and schema-compatibility check. It does not migrate. If the API starts before step 2, liveness stays HTTP 200 and readiness stays HTTP 503 until the migration command succeeds. The API then becomes ready without a restart.
+
+`GET /api/v1/fixtures/instruments` and `GET /api/v1/fixtures/instruments/{id}/candles` are read-only synthetic fixtures. They do not use PostgreSQL, so they still respond when readiness is HTTP 503. They are not market prices and they do not authorize an order. The loopback workspace that calls them is documented in [docs/development/README.md](docs/development/README.md).
 
 Stop the process with Ctrl-C. On Unix the process also treats SIGTERM as a graceful shutdown. A future trading halt is not this process shutdown.
 
@@ -130,6 +133,15 @@ GitHub Actions is the CI provider. The workflow checks formatting, Clippy, locke
 | Canonical domain vocabulary | Draft shell. UD-01..UD-09 are design-resolved and implementation-pending. Canonical schemas are not published. |
 | Order management, risk, broker, execution, trading readiness | Not implemented |
 | Paper trading and live trading | Not implemented |
+| Local synthetic instrument search, watchlist, and candlestick workspace | Implemented in `apps/trading-web` and the fixture routes. Not a market-data feed |
+
+## Synthetic market workspace
+
+The workspace at `http://127.0.0.1:3000` searches a fixed synthetic catalog, keeps a watchlist in browser storage, and draws candlesticks from `trading-api`. Prices are deterministic fixture output. The banner on the page states that they are not real market prices. Trading stays disabled: there is no order ticket, account, or broker connection.
+
+A database outage does not block the fixture routes. `GET /health/ready` can stay HTTP 503 while the chart still loads. That 503 is database readiness, not trading readiness.
+
+Startup, fixture URLs, and troubleshooting are in [docs/development/README.md](docs/development/README.md).
 
 ## Documentation
 

@@ -1,9 +1,9 @@
 //! Process entry point for the trading API.
 //!
-//! `trading-api` serves health endpoints. `trading-api migrate` applies
-//! infrastructure migrations and exits. Starting the server does not migrate.
-//! Trading commands are not served. HTTP readiness is not Trading Readiness
-//! and grants no submission authority.
+//! `trading-api` serves health endpoints and read-only synthetic fixture
+//! routes. `trading-api migrate` applies infrastructure migrations and exits.
+//! Starting the server does not migrate. Trading commands are not served.
+//! HTTP readiness is not Trading Readiness and grants no submission authority.
 
 use std::process::ExitCode;
 

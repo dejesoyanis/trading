@@ -1,0 +1,30 @@
+{
+  "name": "trading-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/with-no-telemetry.mjs dev --hostname 127.0.0.1 --port 3000",
+    "build": "node scripts/with-no-telemetry.mjs build",
+    "start": "node scripts/with-no-telemetry.mjs start --hostname 127.0.0.1 --port 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-unit-tests.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "lightweight-charts": "5.4.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "typescript": "6.0.3"
+  }
+}

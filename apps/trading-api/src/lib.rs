@@ -1,12 +1,14 @@
 //! Trading API process.
 //!
-//! The process exposes liveness and a read-only PostgreSQL readiness check.
+//! The process exposes liveness, a read-only PostgreSQL readiness check, and
+//! read-only synthetic fixture routes. Fixture routes do not read PostgreSQL.
 //! `trading-api migrate` applies infrastructure migrations and exits. Starting
 //! the server does not migrate. Readiness is not authorization to trade.
 
 mod command;
 mod config;
 mod error;
+mod fixtures;
 mod health;
 mod logging;
 mod server;

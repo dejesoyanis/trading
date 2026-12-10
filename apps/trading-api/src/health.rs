@@ -72,12 +72,21 @@ struct ReadyChecks {
 
 /// Routes served by the process.
 ///
-/// Only liveness and read-only PostgreSQL readiness are registered.
-/// HTTP readiness is not Trading Readiness and grants no submission authority.
+/// Liveness, read-only PostgreSQL readiness, and read-only synthetic fixture
+/// routes are registered. Fixture routes do not touch PostgreSQL. HTTP
+/// readiness is not Trading Readiness and grants no submission authority.
 pub(crate) fn router(state: AppState) -> Router {
     Router::new()
         .route("/health/live", get(live))
         .route("/health/ready", get(ready))
+        .route(
+            "/api/v1/fixtures/instruments",
+            get(crate::fixtures::list_instruments),
+        )
+        .route(
+            "/api/v1/fixtures/instruments/{id}/candles",
+            get(crate::fixtures::instrument_candles),
+        )
         .layer(middleware::from_fn(attach_request_id))
         .with_state(state)
 }
